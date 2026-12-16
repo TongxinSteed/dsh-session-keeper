@@ -2,6 +2,8 @@
 
 DeepSeek Harness (DSH) 的会话生命周期管理插件：可靠删除会话、回收站、每对话文件夹、附件引用计数清理、工作区/存储路径设置。本地运行、MIT 开源。
 
+本项目授权 [DSH Plugin](https://dsh-plugin.org/) 收录本仓库，并在该站展示插件信息。
+
 ## 功能
 
 ### 删除对话
@@ -56,8 +58,26 @@ DeepSeek Harness (DSH) 的会话生命周期管理插件：可靠删除会话、
 - 当前打开中的对话不能删除，需先切换到其他对话。
 - 附件为内容寻址存储，只有确认无其他会话引用时才删除。
 - 需要 DSH 0.3.0-rc.2（开发与测试版本）。
+- 能力分类：会话与消息 / 会话管理
+- 平台：Windows（主要验证）；接口基于 DSH Web 插件标准。
 
 ## 安装
+
+### 方式一：CLI 直接从 GitHub 安装（推荐）
+
+```sh
+dsh plugin --profile web add github:TongxinSteed/dsh-session-keeper
+```
+
+桌面版（desktop profile）用：
+
+```sh
+dsh plugin --profile desktop add github:TongxinSteed/dsh-session-keeper
+```
+
+安装完成后重启 DSH。
+
+### 方式二：克隆后用插件管理器安装本地目录
 
 1. 克隆本仓库到本地任意目录（不要在 DSH 数据目录里）：
 
