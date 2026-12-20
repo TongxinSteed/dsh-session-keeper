@@ -1,0 +1,53 @@
+{
+  "name": "tongxinsteed-dsh-session-keeper",
+  "version": "0.3.1",
+  "type": "module",
+  "description": "会话生命周期管理：可靠删除、回收站、存储路径（本地运行，不产生模型 token）。",
+  "license": "MIT",
+  "author": "TongxinSteed",
+  "keywords": [
+    "deepseek-harness",
+    "dsh-plugin",
+    "session",
+    "recycle-bin"
+  ],
+  "homepage": "https://github.com/TongxinSteed/dsh-session-keeper#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/TongxinSteed/dsh-session-keeper.git"
+  },
+  "bugs": {
+    "url": "https://github.com/TongxinSteed/dsh-session-keeper/issues"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-slots",
+        "@deepseek-ai/dsh-client-ui-context-menu"
+      ]
+    }
+  },
+  "engines": {
+    "node": ">=20",
+    "dsh": ">=0.3.0-rc.2"
+  }
+}

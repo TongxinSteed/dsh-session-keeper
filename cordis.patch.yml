@@ -1,0 +1,7 @@
+- insert:
+    - id: session-keeper
+      name: 'tongxinsteed-dsh-session-keeper'
+      config:
+        retentionDays: 30
+        maxBytes: 10737418240
+        debug: false

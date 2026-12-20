@@ -1,0 +1,19 @@
+{
+  "meta": {
+    "title": "Session keeper",
+    "description": "Manage Session lifecycle: reliable deletion of Session records and conversation files, recycle bin, workspace and storage paths. Runs locally: no tools, no prompt injection, no model tokens."
+  },
+  "menu": {
+    "delete": "Delete conversation…"
+  },
+  "dialog": {
+    "title": "Delete conversation",
+    "cancel": "Cancel",
+    "trash": "Move to recycle bin",
+    "permanent": "Delete permanently",
+    "working": "Working…",
+    "session": "Session record",
+    "cache": "Projection cache",
+    "folder": "Conversation folder"
+  }
+}
